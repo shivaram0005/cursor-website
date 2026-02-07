@@ -7,7 +7,8 @@
 #000000
 
 ###Live Image
-![Cursor Live Image](../assets/cursor-live-image.png)
+![Cursor Live Image](assets/cursor-live-image.png)
+
 
 #### Live Url
 [Live Url](https://cursor001.netlify.app/)
