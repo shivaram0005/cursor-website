@@ -3,360 +3,432 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Cursor Website</title>
+    <title>Cursor — The AI Code Editor</title>
+    <meta
+      name="description"
+      content="Cursor is the best way to code with AI. Agent, Tab, Bugbot, and access to every frontier model — one editor built for extraordinary productivity."
+    />
+    <link rel="icon" type="image/jpeg" href="./assets/Icon.jpeg" />
     <link rel="stylesheet" href="./style.css" />
   </head>
   <body>
-    <header>
-      <nav>
-        <div class="logos-container">
-          <img class="logo-one" src="./assets/Icon.jpeg" alt="" />
-          <img class="logo-two" src="./assets/Cursor_Logo_1.png" alt="" />
-        </div>
-        <div class="navlinks-container">
-          <ul>
-            <li><a href="">Features</a></li>
-            <li><a href="">Enterprise</a></li>
-            <li><a href="">Pricing</a></li>
-            <li><a href="">Resources</a></li>
+    <header class="site-header">
+      <nav class="nav container" aria-label="Primary">
+        <a class="brand" href="#top">
+          <img class="brand-icon" src="./assets/Icon.jpeg" alt="Cursor" />
+          <img class="brand-wordmark" src="./assets/Cursor_Logo_1.png" alt="Cursor" />
+        </a>
+        <button
+          class="nav-toggle"
+          type="button"
+          aria-label="Toggle navigation"
+          aria-expanded="false"
+          aria-controls="nav-panel"
+        >
+          <span></span><span></span><span></span>
+        </button>
+        <div class="nav-panel" id="nav-panel">
+          <ul class="nav-links">
+            <li><a href="#features">Features</a></li>
+            <li><a href="#enterprise">Enterprise</a></li>
+            <li><a href="#pricing">Pricing</a></li>
+            <li><a href="#resources">Resources</a></li>
           </ul>
-        </div>
-        <div class="navbuttons-container">
-          <button class="signin-button">Sign in</button>
-          <button class="download-button">Download</button>
+          <div class="nav-actions">
+            <button class="btn btn-ghost" type="button">Sign in</button>
+            <button class="btn btn-solid" type="button">Download</button>
+          </div>
         </div>
       </nav>
     </header>
-    <main>
-      <section class="hero-section">
+
+    <main id="top">
+      <!-- Hero -->
+      <section class="hero container">
+        <div class="hero-glow" aria-hidden="true"></div>
+        <a class="hero-badge" href="#resources">
+          <span class="badge-pill">New</span>
+          Cursor 2.0 · Composer is here
+          <span class="badge-arrow" aria-hidden="true">→</span>
+        </a>
         <h1>
-          Built to make you extraordinarily productive, <br />
+          Built to make you
+          <span class="gradient-text">extraordinarily productive</span> —
           Cursor is the best way to code with AI.
         </h1>
-        <button>Download for Windows</button>
+        <p class="hero-sub">
+          Agent, Tab, Bugbot, and every frontier model in one editor. Pair
+          program with AI that actually understands your codebase.
+        </p>
+        <div class="hero-actions">
+          <button class="btn btn-solid btn-lg" type="button">
+            Download for Windows
+          </button>
+          <a class="btn btn-ghost btn-lg" href="#features">Explore features</a>
+        </div>
+        <p class="hero-note">Free to try · No credit card required</p>
       </section>
-      <section class="image-section">
-        <div class="image">
-          <img src="./assets/image.png" alt="" />
+
+      <!-- Hero screenshot -->
+      <section class="hero-shot container">
+        <div class="media-frame">
+          <img
+            src="./assets/image.png"
+            alt="The Cursor editor with an AI agent panel open"
+          />
         </div>
       </section>
-      <section class="trusted-section">
-        <h3>Trusted every day by millions of professional developer</h3>
-        <div class="image-section">
-          <img src="./assets/stripe.svg" alt="" />
-          <img src="./assets/open-ai.svg" alt="" />
-          <img src="./assets/linear.svg" alt="" />
-          <img src="./assets/datadog.svg" alt="" />
-          <img src="./assets/nvidia.svg" alt="" />
-          <img src="./assets/figma.svg" alt="" />
-          <img src="./assets/ramp.svg" alt="" />
-          <img src="./assets/adobe.svg" alt="" />
+
+      <!-- Trusted logos -->
+      <section class="trusted container">
+        <p class="trusted-title">
+          Trusted every day by millions of professional developers
+        </p>
+        <div class="trusted-row">
+          <img src="./assets/stripe.svg" alt="Stripe" />
+          <img src="./assets/open-ai.svg" alt="OpenAI" />
+          <img src="./assets/linear.svg" alt="Linear" />
+          <img src="./assets/datadog.svg" alt="Datadog" />
+          <img src="./assets/nvidia.svg" alt="NVIDIA" />
+          <img src="./assets/figma.svg" alt="Figma" />
+          <img src="./assets/ramp.svg" alt="Ramp" />
+          <img src="./assets/adobe.svg" alt="Adobe" />
         </div>
       </section>
-      <section class="ideas">
-        <div class="text">
+      <!-- Feature: Agent -->
+      <section class="feature container" id="features">
+        <div class="feature-text">
+          <p class="eyebrow">Agent</p>
           <h2>Agent turns ideas into code</h2>
-          <h3>
-            A human-AI programmer, orders of magnitude more effective than any
-            developer alone
-          </h3>
-          <a href="">Lear about Agent</a>
+          <p class="feature-sub">
+            A human–AI programmer, orders of magnitude more effective than any
+            developer alone. Describe the change and watch it happen across
+            your whole project.
+          </p>
+          <a class="text-link" href="#">
+            Learn about Agent <span aria-hidden="true">→</span>
+          </a>
         </div>
-        <div class="image-section">
-          <img src="./assets/ideas.png" alt="" />
+        <div class="feature-media">
+          <div class="media-frame">
+            <img
+              src="./assets/ideas.png"
+              alt="Cursor agent planning a multi-file change"
+            />
+          </div>
         </div>
       </section>
-      <section class="magical">
-        <div class="magical-img">
-          <img src="./assets/magical.png" alt="" />
-        </div>
-        <div class="magical-text">
+
+      <!-- Feature: Tab -->
+      <section class="feature feature-reverse container">
+        <div class="feature-text">
+          <p class="eyebrow">Tab</p>
           <h2>Magically accurate autocomplete</h2>
-          <h3>
+          <p class="feature-sub">
             Our custom Tab model predicts your next action with striking speed
-            and precision
-          </h3>
-          <a href="">Learn about Tab</a>
+            and precision — so the code you meant to write just appears.
+          </p>
+          <a class="text-link" href="#">
+            Learn about Tab <span aria-hidden="true">→</span>
+          </a>
+        </div>
+        <div class="feature-media">
+          <div class="media-frame">
+            <img src="./assets/magical.png" alt="Tab suggesting an edit inline" />
+          </div>
         </div>
       </section>
-      <section class="ideas">
-        <div class="text">
+
+      <!-- Feature: Ecosystem -->
+      <section class="feature container">
+        <div class="feature-text">
+          <p class="eyebrow">Ecosystem</p>
           <h2>Everywhere software gets built</h2>
-          <h3>
-            Cursor is in GitHub reviewing your PRs, a teammate is Slack, and
-            anywhere else you work
-          </h3>
-          <a href="">Learn about Cursor's ecosystem</a>
+          <p class="feature-sub">
+            Cursor is in GitHub reviewing your PRs, a teammate in Slack, and
+            anywhere else you work — one AI, every surface.
+          </p>
+          <a class="text-link" href="#">
+            Learn about Cursor's ecosystem <span aria-hidden="true">→</span>
+          </a>
         </div>
-        <div class="image-section">
-          <img src="./assets/ideas.png" alt="" />
-        </div>
-      </section>
-      <h2 class="build-software">The new way to build software</h2>
-      <section class="testimonials-container">
-        <div class="testimonials">
-          <div class="testimonials-content">
-            <div class="text">
-              <p>
-                It was night and day from one batch to anohter, adoption went
-                from single digits to over 80%. It just spread like wildfire,
-                all the best builders were using Cursor.
-              </p>
-            </div>
-            <div class="details">
-              <div>
-                <img src="./assets/diana-hu-avatar.webp" alt="" />
-              </div>
-              <div>
-                <h2>Diana Hu.</h2>
-                <p>General Partner, Y Combinator</p>
-              </div>
-            </div>
-          </div>
-          <div class="testimonials-content">
-            <div class="text">
-              <p>
-                It was night and day from one batch to anohter, adoption went
-                from single digits to over 80%. It just spread like wildfire,
-                all the best builders were using Cursor.
-              </p>
-            </div>
-            <div class="details">
-              <div>
-                <img src="./assets/diana-hu-avatar.webp" alt="" />
-              </div>
-              <div>
-                <h2>Diana Hu.</h2>
-                <p>General Partner, Y Combinator</p>
-              </div>
-            </div>
-          </div>
-          <div class="testimonials-content">
-            <div class="text">
-              <p>
-                It was night and day from one batch to anohter, adoption went
-                from single digits to over 80%. It just spread like wildfire,
-                all the best builders were using Cursor.
-              </p>
-            </div>
-            <div class="details">
-              <div>
-                <img src="./assets/diana-hu-avatar.webp" alt="" />
-              </div>
-              <div>
-                <h2>Diana Hu.</h2>
-                <p>General Partner, Y Combinator</p>
-              </div>
-            </div>
-          </div>
-          <div class="testimonials-content">
-            <div class="text">
-              <p>
-                It was night and day from one batch to anohter, adoption went
-                from single digits to over 80%. It just spread like wildfire,
-                all the best builders were using Cursor.
-              </p>
-            </div>
-            <div class="details">
-              <div>
-                <img src="./assets/diana-hu-avatar.webp" alt="" />
-              </div>
-              <div>
-                <h2>Diana Hu.</h2>
-                <p>General Partner, Y Combinator</p>
-              </div>
-            </div>
-          </div>
-          <div class="testimonials-content">
-            <div class="text">
-              <p>
-                It was night and day from one batch to anohter, adoption went
-                from single digits to over 80%. It just spread like wildfire,
-                all the best builders were using Cursor.
-              </p>
-            </div>
-            <div class="details">
-              <div>
-                <img src="./assets/diana-hu-avatar.webp" alt="" />
-              </div>
-              <div>
-                <h2>Diana Hu.</h2>
-                <p>General Partner, Y Combinator</p>
-              </div>
-            </div>
-          </div>
-          <div class="testimonials-content">
-            <div class="text">
-              <p>
-                It was night and day from one batch to anohter, adoption went
-                from single digits to over 80%. It just spread like wildfire,
-                all the best builders were using Cursor.
-              </p>
-            </div>
-            <div class="details">
-              <div>
-                <img src="./assets/diana-hu-avatar.webp" alt="" />
-              </div>
-              <div>
-                <h2>Diana Hu.</h2>
-                <p>General Partner, Y Combinator</p>
-              </div>
-            </div>
+        <div class="feature-media">
+          <div class="media-frame">
+            <img
+              src="./assets/ideas.png"
+              alt="Cursor working across GitHub and Slack"
+            />
           </div>
         </div>
       </section>
-      <section class="frontier-container">
-        <div class="frontier-main">
-          <h2>Stay on the frontier</h2>
-          <div class="frontier-content">
-            <div class="frontier-main-content">
-              <div class="text-content">
-                <h2>Access the best models</h2>
-                <p>
-                  Choose between every cutting-edge model from OpenAi,
-                  Anthropic, Gemini, and xAI
-                </p>
-                <a href="#">Explore models</a>
-              </div>
-              <div class="image-content">
-                <img src="./assets/frontier.png" alt="" />
-              </div>
-            </div>
-            <div class="frontier-main-content">
-              <div class="text-content">
-                <h2>Access the best models</h2>
-                <p>
-                  Choose between every cutting-edge model from OpenAi,
-                  Anthropic, Gemini, and xAI
-                </p>
-                <a href="#">Explore models</a>
-              </div>
-              <div class="image-content">
-                <img src="./assets/frontier.png" alt="" />
-              </div>
-            </div>
-            <div class="frontier-main-content">
-              <div class="text-content">
-                <h2>Access the best models</h2>
-                <p>
-                  Choose between every cutting-edge model from OpenAi,
-                  Anthropic, Gemini, and xAI
-                </p>
-                <a href="#">Explore models</a>
-              </div>
-              <div class="image-content">
-                <img src="./assets/frontier.png" alt="" />
-              </div>
-            </div>
-          </div>
-        </div>
-      </section>
-      <section class="changelog">
-        <h2>Changelog</h2>
-        <div class="changelog-container">
-          <div class="changelog-content">
-            <p><span>2.4</span> Jan 22, 2025</p>
-            <h2>Subagents,Skills, and Image Generation</h2>
-          </div>
-          <div class="changelog-content">
-            <p><span>2.4</span> Jan 22, 2025</p>
-            <h2>Subagents,Skills, and Image Generation</h2>
-          </div>
-          <div class="changelog-content">
-            <p><span>2.4</span> Jan 22, 2025</p>
-            <h2>Subagents,Skills, and Image Generation</h2>
-          </div>
-          <div class="changelog-content">
-            <p><span>2.4</span> Jan 22, 2025</p>
-            <h2>Subagents,Skills, and Image Generation</h2>
-          </div>
-        </div>
-        <a href="">See what's new in Cursor</a>
-      </section>
-      <section class="teaching-img">
-        <img src="./assets/teaching.png" alt="" />
-      </section>
-      <section class="try-cursor-now">
-        <div class="content">
-          <div>
-            <h1>Try Cursor now</h1>
-            <button>Download for windows</button>
-          </div>
-        </div>
-      </section>
-      <footer class="footer">
-        <div class="footer-container">
-          <div class="footer-column">
-            <h4>Product</h4>
-            <ul>
-              <li><a href="#">Features</a></li>
-              <li><a href="#">Enterprise</a></li>
-              <li><a href="#">Web Agents</a></li>
-              <li><a href="#">Bugbot</a></li>
-              <li><a href="#">CLI</a></li>
-              <li><a href="#">Pricing</a></li>
-            </ul>
-          </div>
 
-          <div class="footer-column">
-            <h4>Resources</h4>
-            <ul>
-              <li><a href="#">Download</a></li>
-              <li><a href="#">Changelog</a></li>
-              <li><a href="#">Docs</a></li>
-              <li><a href="#">Learn</a></li>
-              <li><a href="#">Forum</a></li>
-              <li><a href="#">Status</a></li>
-            </ul>
+      <!-- Testimonials -->
+      <h2 class="section-title container">The new way to build software</h2>
+      <section class="testimonials container">
+        <article class="testimonial-card">
+          <p class="quote">
+            “It was night and day from one batch to another — adoption went
+            from single digits to over 80%. It just spread like wildfire; all
+            the best builders were using Cursor.”
+          </p>
+          <div class="testimonial-author">
+            <img src="./assets/diana-hu-avatar.webp" alt="Diana Hu" />
+            <div>
+              <h3>Diana Hu</h3>
+              <p>General Partner, Y Combinator</p>
+            </div>
           </div>
-
-          <div class="footer-column">
-            <h4>Company</h4>
-            <ul>
-              <li><a href="#">Careers</a></li>
-              <li><a href="#">Blog</a></li>
-              <li><a href="#">Community</a></li>
-              <li><a href="#">Workshops</a></li>
-              <li><a href="#">Students</a></li>
-              <li><a href="#">Brand</a></li>
-            </ul>
+        </article>
+        <article class="testimonial-card">
+          <p class="quote">
+            “Our engineers stopped asking whether they could use Cursor and
+            started asking why anyone was not on it yet. Ship velocity is
+            visibly up.”
+          </p>
+          <div class="testimonial-author">
+            <div class="initials-avatar" aria-hidden="true">JP</div>
+            <div>
+              <h3>James Porter</h3>
+              <p>Head of Engineering, Northwind</p>
+            </div>
           </div>
-
-          <div class="footer-column">
-            <h4>Legal</h4>
-            <ul>
-              <li><a href="#">Terms of Service</a></li>
-              <li><a href="#">Privacy Policy</a></li>
-              <li><a href="#">Data Use</a></li>
-              <li><a href="#">Security</a></li>
-            </ul>
+        </article>
+        <article class="testimonial-card">
+          <p class="quote">
+            “The agent handles the boring 80% of a task so I can spend my
+            attention on the interesting 20%. It changed how I plan my day.”
+          </p>
+          <div class="testimonial-author">
+            <div class="initials-avatar" aria-hidden="true">PS</div>
+            <div>
+              <h3>Priya Sharma</h3>
+              <p>Staff Engineer, Acme AI</p>
+            </div>
           </div>
-
-          <div class="footer-column">
-            <h4>Connect</h4>
-            <ul>
-              <li><a href="#">X</a></li>
-              <li><a href="#">LinkedIn</a></li>
-              <li><a href="#">YouTube</a></li>
-            </ul>
-          </div>
+        </article>
+      </section>
+      <!-- Frontier -->
+      <section class="frontier container" id="enterprise">
+        <p class="eyebrow eyebrow-center">Frontier intelligence</p>
+        <h2 class="section-title">Stay on the frontier</h2>
+        <div class="frontier-grid">
+          <article class="frontier-card">
+            <div class="media-frame">
+              <img src="./assets/frontier.png" alt="Model picker inside Cursor" />
+            </div>
+            <h3>Access the best models</h3>
+            <p>
+              Choose between every cutting-edge model from OpenAI, Anthropic,
+              Gemini, and xAI — one subscription, every frontier.
+            </p>
+            <a class="text-link" href="#">
+              Explore models <span aria-hidden="true">→</span>
+            </a>
+          </article>
+          <article class="frontier-card">
+            <div class="media-frame">
+              <img
+                src="./assets/magical.png"
+                alt="Cursor customized to a team's workflow"
+              />
+            </div>
+            <h3>Works the way you do</h3>
+            <p>
+              Tune Tab, agent behaviors, and codebase rules to match your
+              team's conventions — from style guides to internal SDKs.
+            </p>
+            <a class="text-link" href="#">
+              Customize Cursor <span aria-hidden="true">→</span>
+            </a>
+          </article>
+          <article class="frontier-card">
+            <div class="media-frame">
+              <img
+                src="./assets/frontier.png"
+                alt="Security controls for enterprise teams"
+              />
+            </div>
+            <h3>Secure by default</h3>
+            <p>
+              Privacy mode, SOC 2 certification, and zero data retention
+              options keep your code yours — even at enterprise scale.
+            </p>
+            <a class="text-link" href="#">
+              Read the security docs <span aria-hidden="true">→</span>
+            </a>
+          </article>
         </div>
+      </section>
 
+      <!-- Changelog -->
+      <section class="changelog container" id="resources">
+        <p class="eyebrow eyebrow-center">Changelog</p>
+        <h2 class="section-title">See what's new in Cursor</h2>
+        <div class="changelog-grid">
+          <article class="changelog-card">
+            <p class="changelog-meta">
+              <span class="version-pill">2.4</span> Jan 22, 2026
+            </p>
+            <h3>Subagents, Skills, and image generation</h3>
+            <a class="text-link" href="#">
+              Read more <span aria-hidden="true">→</span>
+            </a>
+          </article>
+          <article class="changelog-card">
+            <p class="changelog-meta">
+              <span class="version-pill">2.3</span> Dec 12, 2025
+            </p>
+            <h3>Composer multi-file edits, 4× faster</h3>
+            <a class="text-link" href="#">
+              Read more <span aria-hidden="true">→</span>
+            </a>
+          </article>
+          <article class="changelog-card">
+            <p class="changelog-meta">
+              <span class="version-pill">2.2</span> Nov 3, 2025
+            </p>
+            <h3>Bugbot in GitHub with one-click fixes</h3>
+            <a class="text-link" href="#">
+              Read more <span aria-hidden="true">→</span>
+            </a>
+          </article>
+          <article class="changelog-card">
+            <p class="changelog-meta">
+              <span class="version-pill">2.1</span> Oct 9, 2025
+            </p>
+            <h3>Tab learns your codebase rules</h3>
+            <a class="text-link" href="#">
+              Read more <span aria-hidden="true">→</span>
+            </a>
+          </article>
+        </div>
+      </section>
+
+      <!-- Teaching image -->
+      <section class="teaching container">
+        <div class="media-frame">
+          <img src="./assets/teaching.png" alt="Teaching Cursor about your codebase" />
+        </div>
+      </section>
+
+      <!-- CTA -->
+      <section class="cta" id="pricing">
+        <div class="container cta-inner">
+          <h2>Try Cursor now</h2>
+          <p>Join millions of developers shipping faster with AI.</p>
+          <button class="btn btn-solid btn-lg" type="button">
+            Download for Windows
+          </button>
+        </div>
+      </section>
+    </main>
+    <footer class="site-footer">
+      <div class="container">
+        <div class="footer-top">
+          <div class="footer-brand">
+            <a class="brand" href="#top">
+              <img class="brand-icon" src="./assets/Icon.jpeg" alt="Cursor" />
+              <img
+                class="brand-wordmark"
+                src="./assets/Cursor_Logo_1.png"
+                alt="Cursor"
+              />
+            </a>
+            <p>
+              The AI code editor built for extraordinary productivity — pair
+              program with AI that understands your codebase.
+            </p>
+          </div>
+          <nav class="footer-columns" aria-label="Footer">
+            <div class="footer-column">
+              <h4>Product</h4>
+              <ul>
+                <li><a href="#features">Features</a></li>
+                <li><a href="#enterprise">Enterprise</a></li>
+                <li><a href="#">Web Agents</a></li>
+                <li><a href="#">Bugbot</a></li>
+                <li><a href="#">CLI</a></li>
+                <li><a href="#pricing">Pricing</a></li>
+              </ul>
+            </div>
+            <div class="footer-column">
+              <h4>Resources</h4>
+              <ul>
+                <li><a href="#">Download</a></li>
+                <li><a href="#resources">Changelog</a></li>
+                <li><a href="#">Docs</a></li>
+                <li><a href="#">Learn</a></li>
+                <li><a href="#">Forum</a></li>
+                <li><a href="#">Status</a></li>
+              </ul>
+            </div>
+            <div class="footer-column">
+              <h4>Company</h4>
+              <ul>
+                <li><a href="#">Careers</a></li>
+                <li><a href="#">Blog</a></li>
+                <li><a href="#">Community</a></li>
+                <li><a href="#">Workshops</a></li>
+                <li><a href="#">Students</a></li>
+                <li><a href="#">Brand</a></li>
+              </ul>
+            </div>
+            <div class="footer-column">
+              <h4>Legal</h4>
+              <ul>
+                <li><a href="#">Terms of Service</a></li>
+                <li><a href="#">Privacy Policy</a></li>
+                <li><a href="#">Data Use</a></li>
+                <li><a href="#">Security</a></li>
+              </ul>
+            </div>
+            <div class="footer-column">
+              <h4>Connect</h4>
+              <ul>
+                <li><a href="#">X</a></li>
+                <li><a href="#">LinkedIn</a></li>
+                <li><a href="#">YouTube</a></li>
+              </ul>
+            </div>
+          </nav>
+        </div>
         <div class="footer-bottom">
           <p>© 2026 Cursor · SOC 2 Certified</p>
-
           <div class="footer-actions">
-            <button class="icon-btn">🌙</button>
-            <button class="icon-btn">🌐</button>
-
-            <select class="language-select">
+            <button class="icon-btn" type="button" aria-label="Toggle theme">
+              🌙
+            </button>
+            <button class="icon-btn" type="button" aria-label="Region">
+              🌐
+            </button>
+            <select class="language-select" aria-label="Language">
               <option>English</option>
               <option>Hindi</option>
               <option>Spanish</option>
             </select>
           </div>
         </div>
-      </footer>
-    </main>
+      </div>
+    </footer>
+
+    <script>
+      (function () {
+        var toggle = document.querySelector(".nav-toggle");
+        var panel = document.getElementById("nav-panel");
+        toggle.addEventListener("click", function () {
+          var open = document.body.classList.toggle("nav-open");
+          toggle.setAttribute("aria-expanded", open ? "true" : "false");
+        });
+        panel.querySelectorAll("a").forEach(function (link) {
+          link.addEventListener("click", function () {
+            document.body.classList.remove("nav-open");
+            toggle.setAttribute("aria-expanded", "false");
+          });
+        });
+      })();
+    </script>
   </body>
 </html>
+
+
+
